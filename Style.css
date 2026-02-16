@@ -1,0 +1,27 @@
+body {
+    background-color: lightblue;
+}
+
+
+.Division {
+    border: lightseagreen 3px;
+    padding: 10px;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: white;
+    box-shadow: 0 0 10px rosybrown(0,0,0,5);
+
+}
+
+
+#first-children-heading{
+        
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+#second-children-heading{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
